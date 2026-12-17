@@ -240,6 +240,7 @@
   function revealRow(index, guess, verdicts, animate) {
     const row = rowEl(index);
     const step = animate ? 300 : 0;
+    const midpoint = 290; // half of the .58s flip, when the tile is edge-on
     verdicts.forEach(function (verdict, c) {
       const tile = row.children[c];
       tile.textContent = guess[c].toUpperCase();
@@ -250,13 +251,13 @@
       if (animate) {
         tile.style.animationDelay = (c * step) + "ms";
         tile.classList.add("reveal");
-        setTimeout(apply, c * step + 250);
+        setTimeout(apply, c * step + midpoint);
       } else {
         tile.classList.remove("filled");
         apply();
       }
     });
-    return animate ? (COLS - 1) * step + 500 : 0;
+    return animate ? (COLS - 1) * step + 580 : 0;
   }
 
   /* ---------- feedback ---------- */
@@ -324,15 +325,15 @@
         saveGame();
         recordResult(true, state.guesses.length);
         rowEl(index).classList.add("bounce");
-        const praise = ["Genius", "Magnificent", "Impressive", "Splendid", "Great", "Phew"];
-        toast(praise[state.guesses.length - 1], 2200);
-        setTimeout(function () { openStats(); }, 1600);
+        const praise = ["Remarkable", "Excellent", "Very good", "Nicely done", "Got there", "Just in time"];
+        toast(praise[state.guesses.length - 1], 2400);
+        setTimeout(function () { openStats(); }, 2000);
       } else if (state.guesses.length === ROWS) {
         state.status = "lost";
         saveGame();
         recordResult(false, 0);
-        toast(state.answer.toUpperCase(), 3200);
-        setTimeout(function () { openStats(); }, 2000);
+        toast(state.answer.toUpperCase(), 3400);
+        setTimeout(function () { openStats(); }, 2400);
       } else {
         saveGame();
       }

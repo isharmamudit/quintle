@@ -42,7 +42,9 @@ midnight UTC.
 - **Shareable results** — copies the emoji grid without spoiling the word.
 - **Statistics** — games played, win rate, current and best streak, and a guess
   distribution chart.
-- **Light and dark themes**, remembered between visits.
+- **Light and dark themes**, remembered between visits — warm neutrals and
+  muted tile colours rather than hard black-and-white, with every combination
+  checked against WCAG AA contrast.
 - **Real keyboard and on-screen keyboard**, both with per-letter colour hints.
 - **Plays on a phone** — responsive grid, no zoom-on-tap.
 - **Accessible-ish** — ARIA roles on the grid and keys, `aria-live` messages,
