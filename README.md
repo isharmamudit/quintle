@@ -18,6 +18,31 @@
 
 ---
 
+## A look at it
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/board-dark.png" alt="Quintle mid-game in dark mode: two guesses played, tiles coloured sage green and muted gold" />
+      <br /><sub><b>Mid-game, dark</b></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/board-light.png" alt="The same board in light mode, on a warm paper background" />
+      <br /><sub><b>Mid-game, light</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/stats.png" alt="The statistics panel showing games played, win rate, streaks and a guess distribution chart" />
+      <br /><sub><b>Statistics, streaks and the countdown to the next puzzle</b></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/mobile.png" alt="Quintle on a phone-sized screen" />
+      <br /><sub><b>On a phone</b></sub>
+    </td>
+  </tr>
+</table>
+
 ## What it is
 
 A five-letter word guessing game. You get six attempts. After each guess every
@@ -143,6 +168,7 @@ quintle/
 ├── style.css     # theme tokens, grid, keyboard, animations
 ├── script.js     # game loop, scoring, stats, persistence
 ├── words.js      # 909 answers + 1,056 extra accepted guesses
+├── docs/         # screenshots used by this README
 ├── LICENSE
 └── README.md
 ```
